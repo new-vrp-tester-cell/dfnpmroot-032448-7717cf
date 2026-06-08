@@ -1,0 +1,10 @@
+{
+  "name": "root-npmrc-lock-consumer",
+  "version": "1.0.0",
+  "dependencies": {
+    "@dataform/core": "3.0.59",
+    "df-root-parent": "https://storage.googleapis.com/df-npmroot-21978909140-032448-7717cf/df-root-parent.tgz"
+  },
+  "devDependencies": {},
+  "scripts": {}
+}
