@@ -1,0 +1,2 @@
+config { type: "operations" }
+select "DF_NPMROOT_BASE_20260608T032448Z" as marker;
